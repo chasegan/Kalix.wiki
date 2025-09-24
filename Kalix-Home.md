@@ -8,7 +8,6 @@ Kalix is a hydrologic and river-management modelling platform focussed on core p
 
 # Links
 
-* Github repository: https://github.com/chasegan/Kalix
 * Development issue tracker: https://github.com/chasegan/Kalix/issues
 * MPL2.0 licence: https://www.mozilla.org/en-US/MPL/2.0/
 
