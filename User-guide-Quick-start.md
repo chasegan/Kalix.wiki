@@ -20,6 +20,8 @@ Kalix models conceptualise river systems as a network of node and links. Nodes a
 
 The model operates on a constant timestep (typically daily but configurable). The code block below shows an example model.
 
+<img width="204" height="349" alt="image" src="https://github.com/user-attachments/assets/a6d5a5ca-1f51-4719-b624-514defe52ccc" />
+
 ```
 [attributes]
 ini_version = 0.0.1
