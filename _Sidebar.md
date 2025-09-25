@@ -21,3 +21,4 @@
     - [Model repositories](Model-repositories)
     - [Functions](Functions)
     - [AI tooling](AI-tooling)
+    - [Python bindings](Python-bindings)
