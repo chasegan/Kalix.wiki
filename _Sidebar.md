@@ -3,6 +3,7 @@
     - [Nomenclature](Development-notes-Nomenclature)
     - [Default units](Development-notes-Default-units)
     - [Mass balance](Development-notes-Mass-balance)
+    - [Model initialisation](Development-nodes-Model-initialisation)
     - [On routing](Development-notes-On-routing)
     - [On ordering](Development-notes-On-ordering)
     - [On resource assessment](Development-notes-On-resource-assessment)
