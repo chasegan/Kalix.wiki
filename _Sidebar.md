@@ -6,7 +6,6 @@
     - [On routing](Development-notes-On-routing)
     - [On ordering](Development-notes-On-ordering)
     - [On resource assessment](Development-notes-On-resource-assessment)
-    - [On pumping pools](Development-notes-On-pumping-pools)
     - [Hot changes](Development-notes-Hot-changes)
     - [Model repositories](Development-notes-Model-repositories)
     - [Functions](Development-notes-Functions)
