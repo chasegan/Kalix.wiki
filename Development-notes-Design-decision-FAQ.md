@@ -82,6 +82,10 @@ Have to consider whether this is a worthwhile improvement. Dead storage, includi
 - violating my self-imposed principle which says "don’t creating compound nodes"
 If you decide to put it in, you can follow technical specs provided by Davo (https://drive.google.com/drive/folders/1Uyipd_9meozlIWRuODYKepmrXawm89vd?usp=sharing)
 
+# What do I want to do about uncertainty?
 
+I guess this is a question about the integrated tooling. Off the cuff, here is what we need to support a range of work related to uncertainty:
+- Metropolis-style optimisers (DREAM)
+- Ensembles of runs (for CC or sensitivity)
 
 
