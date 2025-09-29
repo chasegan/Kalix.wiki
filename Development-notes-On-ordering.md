@@ -1,3 +1,5 @@
+# Demands and ordering
+
 **Ordering vs demands** 
 
 I want to help modellers by clearly differentiating between orders (which informs operations) and demands (by which I mean consumptive demand at the extraction point). In Source, although you can order without extracting, and you can extract without ordering, the two concepts are confusingly entangled. The idea would be to separate these two quantities so they can be reasoned about and controlled more easily.
@@ -28,6 +30,18 @@ I need to think this through more, but I like the idea of Kalix making operation
 - Eventually we get to a node that needs to make an operational decision. This triggers ordering calculations. **Leaving the decision to the latest responsible moment** is principle in Lean project management and software development.
 - In that phase we calculate just the orders we need to make the operational decision. Need to think about how we know what is needed, and how we cache the details just in case we need them for an operational node (e.g. splitter) further down.
 - We want functions to be very clear about whether they are seeing new values or old values. The top-to-bottom execution order helps.
+
+**Pumping pools?**
+
+I want supply points to have some flexibility allowing them to take ordered water even if it doesn't show up exactly on the day.
+
+The way this works in real life is that pumps are often sitting in pools which can be drawn down a bit if the timing of the release doesn't match the demand to-the-hour.
+
+The pool would sit there full (not impacting the mass balance). Reg demands would draw on the pool (maybe a reasonable vol for the pool is 1 day demand in many cases) and if delivery is delayed a bit it fills back up whenever it comes.
+
+These shouldn't evaporate or seep. That would be giving them too much physical meaning. 
+
+This would give modellers a simple and effective way to remedy modelling artifacts related to timing of orders. The pumping pool feature should be readily available for use within the extraction point (user). Modellers can opt out by just not using them.
 
 # Summary of goals
 
