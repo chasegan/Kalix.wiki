@@ -1,3 +1,12 @@
+# Ordering
+
+Source's ordering system uses an array of orders. This is a seemingly nice idea, but it leads to real difficulty for modellers in debugging or controlling simulation of river operations.
+- At every location there's an array of orders, order_i is the requested flow if it is going to arrive in i days.
+- The length of the array is the maximum travel time.
+- This array propagates up the network each day (travelling the whole network at the speed of light) updating values as it moves from one node to the next.
+
+A more transparent (and/or simpler) system is probably better for most applications.
+
 # Demands and ordering
 
 **Ordering vs demands** 
