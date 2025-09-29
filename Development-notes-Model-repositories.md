@@ -10,7 +10,7 @@ Where to start?
     - A local library and a remote backup
     - Keep the model and inputs, but don’t hold results in the backup (generally)
     - Include a batch file, to remove any ambiguity about how the model was run
-    - 
+
 - How we can improve on Eunomia.
     - There’s no diff
     - There’s no merging
