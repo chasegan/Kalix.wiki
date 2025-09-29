@@ -88,4 +88,35 @@ I guess this is a question about the integrated tooling. Off the cuff, here is w
 - Metropolis-style optimisers (DREAM)
 - Ensembles of runs (for CC or sensitivity)
 
+# TOML or INI
 
+I like the idea of a lazy (or lets say very tolerant) sort of TOML format. Overall I like the style and features, but there is a little too much ceremony with how you need to specify values. The old INI format is like TOML, but not as rich or as complex. Somewhere between those two might be a nice balance.
+Coincidentally, I recently found the following post on GitHub which validates my feelings exactly: https://github.com/madmurphy/libconfini/wiki/An-INI-critique-of-TOML.
+
+> “It is possible that at some point TOML designers will fix [the issues]. If they will do so, they will finally end up re-inventing INI files”.
+
+
+Existing tools:
+
+- Rust has several crates for parsing TOML.
+    - Option 1: **toml-edit**
+    (https://crates.io/crates/toml_edit) has 100’s of millions of downloads. It round-trips toml files but usage appears to be a little bit complex. Hopefully it’s simple if I don’t need all the features.
+    - Option 2: **toml**
+    https://docs.rs/toml/latest/toml/
+    ****I suppose this is the most-used toml library, also with 100’s of millions of downloads. This is compatible with rust’s Serde serialization framework. https://serde.rs/. Maybe that means I can just throw the whole model at it and see what happens? The thing is, I don’t want to serialize all the properties of all the nodes… not even all the public properties. I want to be more strategic than that. **I DONT NEED THIS MUCH INBUILT POWER**
+    - Option 3: **decent-toml-rs-alternative**
+    https://crates.io/crates/decent-toml-rs-alternative this was a fork of toml-rs, which does not depend on serde. This makes compilation quicker, but may do away with some features compared to toml-rs. This library has only 10_000 downloads. Not sure about this one. **NOT ENOUGH USERS**
+- Rust has several crates for parsing INIs. Here is a link to search results on [crates.io](http://crates.io/): https://crates.io/keywords/ini. Some standout ones are listed directly below.
+    - Option 1: **ini**
+    (https://crates.io/crates/ini) is built on top of configparser (https://crates.io/crates/configparser) and provides an easy way to parse to, and from, files or strings. Config parser has no dependencies, making this a relatively lightweight choice. The result is a `HashMap<String, HashMap<String, Option<String>>>`.
+    - Option 2: **rust-ini**
+    (https://crates.io/crates/rust-ini)
+    This is the most downloaded ini library on [crates.io](http://crates.io/). The reason this is not my #1 choice is that the result involves bespoke structs. Thus any code I write against this library could not be used with another parser (e.g. a TOML parser).
+    - Option 3: **tini** 
+    https://crates.io/crates/tini is a Tiny INI parser. This one has really nice in-built functions for formatting complex structures, e.g. lists of values, into string properties.
+    - Option 4: **ini-roundtrip**
+    (https://crates.io/crates/ini-roundtrip)
+    This is a new library (with 26,000 downloads in four months) that claims to round-trip INI files. That’s really awesome! … but… the result is just a list of items, with no relationship between sections and key-value pairs, so we’d have to write significant logic to parse the model. **NOT SUITABLE.**
+    - Option 5: **light-ini**
+    (https://lib.rs/crates/light-ini) 
+    A lightweight event driven parser which doesn’t load things until you need them. This is interesting for the GUI, but I suppose we’ll be doing that in Java. This might just add overheads for our basic needs. **NOT SUITABLE.**
