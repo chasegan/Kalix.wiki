@@ -9,9 +9,7 @@ Consider Source. Here you have model results (held in the Result Manager), and y
 - You can’t record inputs.
 - You can’t use results in functions (without creating modelled variables).
 - You can’t use inputs in functions (without creating timeseries variables).
-- You can’t use model results in places normally reserved for
-
-Functions  and which are calculated from inputs or results, via timeseries variables and modelled variables respectively).
+- You can’t use model results in places normally reserved for Functions (which are calculated from inputs or results, via timeseries variables and modelled variables respectively).
 
 # Is postprocessing part of the model?
 
