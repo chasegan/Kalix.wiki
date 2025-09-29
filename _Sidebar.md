@@ -12,3 +12,4 @@
     - [Functions](Development-notes-Functions)
     - [AI tooling](Development-notes-AI-tooling)
     - [Python bindings](Development-notes-Python-bindings)
+    - [Design decision FAQ](Development-notes-Design-decision-FAQ)
