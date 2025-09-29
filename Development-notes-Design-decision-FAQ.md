@@ -1,5 +1,18 @@
 A space for questions that have been asked (often more than once), and a record of the current answer.
 
+# Model inputs, functions, and results?
+
+Are these three separate things, or are they really just the same? I guess the question is really about whether they are managed in the same place within in the model software, and whether they can all be used in the same ways. 
+
+Consider Source. Here you have model results (held in the Result Manager), and you have input data (held in Data Sources), and then you have functions (which are held in the Function Manager). 
+
+- You can’t record inputs.
+- You can’t use results in functions (without creating modelled variables).
+- You can’t use inputs in functions (without creating timeseries variables).
+- You can’t use model results in places normally reserved for
+
+Functions  and which are calculated from inputs or results, via timeseries variables and modelled variables respectively).
+
 # Is postprocessing part of the model?
 
 **Discussion:**
