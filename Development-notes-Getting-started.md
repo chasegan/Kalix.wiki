@@ -2,9 +2,9 @@ _Page status:_ ✅
 
 # Start by getting the Kalix repository
 
-1) Clone the Kalix repository to your coding folder.
-   * You can use git from your terminal or a Git client. I highly recommend the git client [Fork](https://fork.dev/) (no affiliation). 
+1) Clone the Kalix repository
    * https://github.com/chasegan/Kalix
+   * You can use git from your terminal or a Git client. I highly recommend the git client [Fork](https://fork.dev/) (no affiliation). 
    * The repository contains both KalixIDE (Java project) and KalixCLI (Rust project).
 
 # KalixIDE development
