@@ -12,8 +12,8 @@ _The graphical user interface_
 
 1) Set up the Java JDK: Download and install the Java Development Kit, JDK 23
    * https://www.oracle.com/au/java/technologies/downloads
-   * Create a new system environmental variable called JAVA_PATH and set the value to the Java JDK installation folder. E.g. "C:\Program Files\Java\jdk-23" Even though java has been added to your PATH, Gradle looks specifically for JAVA_PATH. 
-   * KalixIDE will be upgraded to JDK 25 LTS once it has matured a bit.
+   * Create a new system environmental variable called JAVA_PATH and set the value to the Java JDK installation folder. E.g. "C:\Program Files\Java\jdk-23" Even though java has been added to your PATH, Gradle looks specifically for JAVA_PATH so you still need to do it.
+   * Note that KalixIDE will be upgraded to JDK 25 LTS once it has matured a bit.
 2) Java IDE: Download the latest version of IntelliJ IDEA from JetBrains. 
    * https://www.jetbrains.com/idea/download/
 3) Start IntelliJ and open the KalixIDE project, which is in the folder ./kalixide/ relative to the repository root.
