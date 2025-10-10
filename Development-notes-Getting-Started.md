@@ -1,1 +1,1 @@
-Moved to: https://github.com/chasegan/Kalix/wiki/Getting-started
+Moved to: https://github.com/chasegan/Kalix/wiki/(1)-Getting-started
