@@ -28,3 +28,15 @@ _The modelling engine_
 3) Start RustRover and open the KalixCLI project, which is at the repository root.
 
 
+# Release instructions
+
+To Release a New Version
+1. Edit VERSION file with new version (e.g., 0.2.0)
+2. Sync Cargo.toml files with 
+  python update_version.py
+3. Build and verify
+  cargo build --release
+  cd kalixide && ./gradlew build
+4. Commit and tag
+  git add -A && git commit -m "Release v0.2.0"
+  git tag v0.2.0
